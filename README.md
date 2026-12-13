@@ -17,3 +17,14 @@ git remote add origin https://github_address
 git push origin master
 git pulll origin master
 ```
+
+## PYTHON Foundation:
+
+- Primitive Variables
+- Function
+- Object
+- Class
+- CLass deep dive
+- Operation & Conditions
+- Loops
+- ...
