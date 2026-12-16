@@ -47,3 +47,10 @@ print("======== Ordinary vs static properties ========")
 # static state.    class bilan birga keladigan classlar
 new_message = Person.message
 print("new_message:", new_message)
+
+# static method
+Person.explain()
+
+
+
+print("============ Special(magic) methods==========")
