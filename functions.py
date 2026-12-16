@@ -42,3 +42,14 @@ print("result2:", result3)
 
 result4 = give_greet(name = "Justin", age = 28)
 print("result2:", result4)
+
+print("=======Scope=====")
+b = 100;
+
+#DEFINE
+def calculate(a, b):  #2
+     c = a * b
+     print(f"the c value: {c}")
+
+#CALL
+calculate(5,50)
